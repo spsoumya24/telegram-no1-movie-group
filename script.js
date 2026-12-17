@@ -1,5 +1,5 @@
 // MaitiHub24: movies.json is the single source for slider and movie cards.
-// Pagination: show exactly 4 movie cards per page. No index.html or style.css change is required.
+// Responsive grid: 4 columns on desktop, 3 on tablet, 2 on mobile. Show 12 movies per page.
 
 const movieGrid = document.getElementById('movie-grid');
 const heroSlide = document.getElementById('movie-slide');
@@ -10,7 +10,7 @@ let movies = [];
 let currentMovieSlide = 0;
 let slideTimer;
 let currentPage = 1;
-const MOVIES_PER_PAGE = 4;
+const MOVIES_PER_PAGE = 12;
 
 // Add pagination styling here so only this script.js file needs replacing.
 const paginationStyle = document.createElement('style');
